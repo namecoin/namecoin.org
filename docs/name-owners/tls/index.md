@@ -321,4 +321,4 @@ All TLS 1.3 cipher suites will work with Namecoin.  If you must use TLS 1.2 or l
 
 ## Using Your Own Tooling
 
-If you prefer, you can issue subordinate CA certificates and TLS certificates using your own CA tooling.  Just point your tooling to the CA certificate and CA private key.  You should make sure that any certificates that you issue with your own tooling contain the Subject Serial Number `Namecoin TLS Certificate`.
+If you prefer, you can issue subordinate CA certificates and TLS certificates using your own CA tooling.  Just point your tooling to the CA certificate and CA private key.  You should make sure that any certificates that you issue with your own tooling contain the Subject Serial Number `Namecoin X.509 Certificate`.
